@@ -1,7 +1,7 @@
 {
-  "name": "claude-sessions",
-  "displayName": "Claude Code Sessions",
-  "description": "Visualize and manage Claude Code sessions from the sidebar",
+  "name": "claude-dock",
+  "displayName": "Claude Dock",
+  "description": "Browse, search, and resume your Claude Code conversations from a sleek sidebar. Click to preview session history, hit play to jump back in.",
   "version": "0.4.0",
   "publisher": "ayautomate",
   "engines": {
